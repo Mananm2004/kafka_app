@@ -1,0 +1,19 @@
+{
+  "name": "kafka-nodejs-orders",
+  "version": "1.0.0",
+  "description": "Simple Kafka producer & consumer for orders (Node.js using kafkajs)",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "consumer": "node src/consumer.js",
+    "send": "node src/send_example.js"
+  },
+  "keywords": ["kafka", "kafkajs", "producer", "consumer", "orders"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2",
+    "kafkajs": "^2.2.4",
+    "uuid": "^9.0.0"
+  }
+}
